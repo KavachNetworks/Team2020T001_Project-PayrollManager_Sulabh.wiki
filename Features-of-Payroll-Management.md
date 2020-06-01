@@ -13,6 +13,8 @@ Features-
 * Employee can she his Designation.
 
 
+***
+
 **Department Module**
 
 Features-
@@ -21,6 +23,8 @@ Features-
 * Admin can see list of Department Details.
 * Only Admin can Edit/Delete/Update records of the Department.
 * All Department form should be validated.
+
+***
 
 **Employee Module** 
 
@@ -32,6 +36,8 @@ Features-
 * Employee can Update his records.
 * All Employee form should be validated.
 
+***
+
 **Salary Module**
 
 Features-
@@ -40,6 +46,8 @@ Features-
 * Admin can Edit/Delete the Salary.
 * Admin can see list of all salary.
 * Employee can see his salary.
+
+***
 
 **Salary Slip Module**
 
